@@ -1,0 +1,26 @@
+{
+  "name": "@enterprise-nx/source",
+  "version": "0.0.0",
+  "license": "MIT",
+  "scripts": {
+    "dev:web": "nx serve web-admin",
+    "dev:api": "nx serve api-gateway",
+    "build": "nx run-many -t build",
+    "test": "nx run-many -t test",
+    "lint": "nx run-many -t lint",
+    "affected:lint": "nx affected -t lint",
+    "affected:test": "nx affected -t test",
+    "affected:build": "nx affected -t build",
+    "graph": "nx graph",
+    "format": "nx format:write",
+    "typecheck": "nx run-many -t typecheck",
+    "docker:compose": "docker compose up -d"
+  },
+  "private": true,
+  "devDependencies": {
+    "@nx/js": "22.7.2",
+    "@nx/workspace": "22.7.2",
+    "nx": "22.7.2",
+    "prettier": "^3.8.3"
+  }
+}
